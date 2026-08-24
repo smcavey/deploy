@@ -13,7 +13,7 @@ metadata:
   namespace: openshift-marketplace
 spec:
   displayName: 'acm-dev-catalog:latest-5.0'
-  image: 'quay.io:443/acm-d/acm-dev-catalog:tag'
+  image: 'quay.io:443/acm-d/acm-dev-catalog:5.0.0-DOWNSTREAM-2026-07-31-15-23-59'
   publisher: grpc
   sourceType: grpc
   updateStrategy:
@@ -27,7 +27,7 @@ metadata:
   namespace: openshift-marketplace
 spec:
   displayName: 'mce-dev-catalog:latest-5.0'
-  image: 'quay.io:443/acm-d/mce-dev-catalog:tag'
+  image: 'quay.io:443/acm-d/mce-dev-catalog:5.0.0-DOWNSTREAM-2026-07-31-15-17-51'
   publisher: grpc
   sourceType: grpc
   updateStrategy:
