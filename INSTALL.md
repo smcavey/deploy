@@ -79,6 +79,19 @@ EOF
 
 Wait: `oc get mch -n open-cluster-management -w`
 
+## 3.5. Pull Secret
+
+```bash
+DOCKER_CONFIG_JSON=`oc extract secret/pull-secret -n openshift-config --to=-`
+```
+
+```bash
+oc create secret generic multiclusterhub-operator-pull-secret \
+    -n open-cluster-management \
+    --from-literal=.dockerconfigjson="$DOCKER_CONFIG_JSON" \
+    --type=kubernetes.io/dockerconfigjson
+```
+
 https://docs.redhat.com/en/documentation/red_hat_advanced_cluster_management_for_kubernetes/2.8/html-single/observability/index#enabling-observability
 
 **Note:** The `mce-subscription-spec` annotation source must match the MCE CatalogSource name from step 1.
